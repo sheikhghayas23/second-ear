@@ -1,0 +1,47 @@
+                                                    {
+  "spec_version": "0.1.0",
+  "network_id": "second_ear",
+  "name": "Second Ear",
+  "description": "A voice-first website helping older adults and their families check suspicious calls or texts, practice pretend scam drills, and prepare a message to a relative.",
+  "author": "Ghayas",
+  "license": "Apache-2.0",
+  "runtime_entry": "./index.html",
+  "entry_agent": "second_ear_guide",
+  "capabilities": [
+    "speech_to_text",
+    "text_to_speech",
+    "rule_based_scam_check",
+    "practice_fire_drills",
+    "multilingual_ui",
+    "rtl_support"
+  ],
+  "agents": [
+    {
+      "id": "second_ear_guide",
+      "role": "Front Guide",
+      "description": "Greets the person, finds out which job they need (check, practice, tell family, or money already sent), and answers in short, calm sentences in their language.",
+      "tools": ["website_get_page_state", "website_set_language", "website_get_first_steps", "website_prepare_family_note"]
+    },
+    {
+      "id": "sign_checker",
+      "role": "Rule-Based Sign Checker",
+      "description": "Turns the person's description into yes / no / not sure answers for the eight fixed questions and runs the rule check. Never says a call is safe.",
+      "tools": ["website_check_signs"]
+    },
+    {
+      "id": "practice_coach",
+      "role": "Scam Fire Drill Coach",
+      "description": "Runs fixed, clearly labeled pretend scam calls and coaches the person from their choices. Never writes new scam scripts.",
+      "tools": ["website_list_drills", "website_start_drill"]
+    }
+  ],
+  "actions": [
+    { "name": "get_page_state", "access": "read", "description": "Returns language, current screen, and last result. Never raw pasted text." },
+    { "name": "check_signs", "access": "read", "description": "Takes the eight answers and returns level, reasons, steps, and source links." },
+    { "name": "get_first_steps", "access": "read", "description": "Takes how the person paid and returns steps from first_steps." },
+    { "name": "list_drills", "access": "read", "description": "Lists the fixed practice drills." },
+    { "name": "start_drill", "access": "write", "description": "Opens one drill by id on this page only." },
+    { "name": "set_language", "access": "write", "description": "Changes the page language." },
+    { "name": "prepare_family_note", "access": "irreversible", "description": "Shows the exact message, then after a yes opens the person's own share, text, or email app." }
+  ]
+}       

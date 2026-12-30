@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline'; connect-src 'self' https://generativelanguage.googleapis.com;" />
+  <title>Second Ear — Scam Check & Practice</title>
+  <link rel="agent-network" href="./second_ear.network.json" type="application/json" />
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #d1d5db;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --danger: #b91c1c;
+      --danger-hover: #991b1b;
+      --warn-bg: #fef3c7;
+      --warn-text: #92400e;
+      --warn-border: #f59e0b;
+      --ok-bg: #e0f2fe;
+      --ok-text: #075985;
+      --font-size: 20px;
+      --radius: 14px;
+    }
+
+    body.large-text { --font-size: 24px; }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font-size: var(--font-size);
+      line-height: 1.5;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 1.25rem;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.5em;
+      letter-spacing: -0.02em;
+    }
+
+    .brand p {
+      margin: 0.2rem 0 0;
+      font-size: 0.85em;
+      color: var(--muted);
+    }
+
+    .header-controls {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    select, input, textarea {
+      font-size: 0.95em;
+      font-family: inherit;
+      padding: 0.7rem 0.9rem;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    button {
+      font-family: inherit;
+      font-size: 1em;
+      font-weight: 600;
+      min-height: 52px;
+      padding: 0.75rem 1.25rem;
+      border-radius: var(--radius);
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.05s;
+    }
+
+    button:active { transform: scale(0.99); }
+    button:focus-visible, select:focus-visible, textarea:focus-visible, input:focus-visible {
+      outline: 3px solid #2563eb;
+      outline-offset: 2px;
+    }
+
+    .btn-small {
+      min-height: 44px;
+      padding: 0.45rem 0.85rem;
+      font-size: 0.85em;
+      background: var(--surface);
+      color: var(--text);
+      border: 2px solid var(--border);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      width: 100%;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+
+    .btn-hero {
+      font-size: 1.25em;
+      min-height: 76px;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 14px rgba(29, 78, 216, 0.25);
+    }
+
+    .btn-danger {
+      background: var(--danger);
+      color: #fff;
+      width: 100%;
+      margin-bottom: 1rem;
+    }
+    .btn-danger:hover { background: var(--danger-hover); }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 2px solid var(--border);
+      width: 100%;
+    }
+    .btn-secondary:hover { background: #e5e7eb; }
+
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+
+    .btn-row-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    @media (max-width: 560px) {
+      .btn-row, .btn-row-3 { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .hidden { display: none !important; }
+
+    .banner-practice {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border: 2px solid var(--warn-border);
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .result-box {
+      padding: 1.25rem;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+      border: 2px solid var(--border);
+    }
+    .result-stop { background: #fee2e2; border-color: #b91c1c; color: #7f1d1d; }
+    .result-careful { background: var(--warn-bg); border-color: var(--warn-border); color: var(--warn-text); }
+    .result-none_found { background: var(--ok-bg); border-color: #0284c7; color: var(--ok-text); }
+
+    .muted { color: var(--muted); font-size: 0.9em; }
+    .status-note {
+      background: #eef2ff;
+      color: #1e3a8a;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      font-size: 0.9em;
+      margin-top: 0.75rem;
+    }
+
+    .progress {
+      font-size: 0.85em;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+
+    ul, ol { padding-left: 1.25rem; }
+    li { margin-bottom: 0.5rem; }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.8em;
+      color: var(--muted);
+      text-align: center;
+    }
+    footer a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1 id="ui-title">Second Ear</h1>
+        <p id="ui-subtitle">Check a strange call or text. Practice staying safe.</p>
+      </div>
+      <div class="header-controls">
+        <select id="lang-select" aria-label="Choose language">
+          <option value="en">English</option>
+          <option value="es">Español</option>
+          <option value="zh">中文</option>
+          <option value="tl">Tagalog</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="ur">اردو</option>
+          <option value="ar">العربية</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+        <button id="text-size-btn" class="btn-small" type="button" aria-label="Toggle larger text">A+</button>
+      </div>
+    </header>
+
+    <!-- Always-available urgent button -->
+    <button id="btn-on-phone" class="btn-danger" type="button">
+      I am on the phone right now
+    </button>
+    <div id="urgent-banner" class="card hidden" role="alert" style="border: 3px solid #b91c1c;">
+      <p style="font-weight: 700; margin-top: 0; color: #991b1b;">
+        Hang up. You can call back on a number you already know. Do not pay or share a code.
+      </p>
+      <button id="btn-close-urgent" class="btn-secondary" type="button">Okay, I understand</button>
+    </div>
+
+    <!-- HOME SCREEN -->
+    <main id="screen-home" class="card">
+      <button id="btn-talk" class="btn-primary btn-hero" type="button">
+        Talk to me
+      </button>
+      <p class="muted" style="text-align: center; margin-top: 0;">
+        Answer 8 short yes-or-no questions by voice or touch. No account needed.
+      </p>
+
+      <div class="btn-row">
+        <button id="btn-practice" class="btn-secondary" type="button">Practice a scam call</button>
+        <button id="btn-family" class="btn-secondary" type="button">Tell my family</button>
+      </div>
+      <div style="margin-top: 0.75rem;">
+        <button id="btn-money-sent" class="btn-secondary" type="button">Money was already sent</button>
+      </div>
+    </main>
+
+    <!-- CHECK SCREEN (8 questions, one at a time) -->
+    <section id="screen-check" class="card hidden" aria-live="polite">
+      <div id="check-progress" class="progress">Question 1 of 8</div>
+      <h2 id="check-question" style="margin-top: 0;">Loading question...</h2>
+
+      <div class="btn-row-3">
+        <button id="ans-yes" class="btn-primary" type="button">Yes</button>
+        <button id="ans-no" class="btn-secondary" type="button">No</button>
+        <button id="ans-unsure" class="btn-secondary" type="button">Not sure</button>
+      </div>
+
+      <div style="margin-top: 1rem;" class="btn-row">
+        <button id="btn-voice-ans" class="btn-secondary" type="button">Say Yes / No</button>
+        <button id="btn-read-q" class="btn-secondary" type="button">Read aloud</button>
+      </div>
+      <div id="voice-status" class="status-note hidden"></div>
+
+      <div style="margin-top: 1rem;">
+        <button class="btn-small btn-back-home" type="button">← Start again</button>
+      </div>
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section id="screen-result" class="card hidden" aria-live="polite">
+      <div id="result-box" class="result-box">
+        <h2 id="result-title" style="margin-top: 0;"></h2>
+      </div>
+      <div id="result-reasons-wrap">
+        <h3>Signs matched:</h3>
+        <ul id="result-reasons"></ul>
+      </div>
+      <h3>What to do next:</h3>
+      <ol id="result-steps"></ol>
+
+      <div class="btn-row">
+        <button id="btn-read-result" class="btn-primary" type="button">Read it aloud</button>
+        <button id="btn-tell-from-result" class="btn-secondary" type="button">Tell my family</button>
+      </div>
+
+      <p class="muted" style="margin-top: 1rem;">
+        Caller ID can be faked, so a phone number cannot prove a call is real.
+        <a href="https://consumer.ftc.gov/consumer-alerts/2016/05/scammers-can-fake-caller-id-info" target="_blank" rel="noopener">FTC source</a>
+      </p>
+      <button class="btn-small btn-back-home" type="button">← Start again</button>
+    </section>
+
+    <!-- PRACTICE SCREEN -->
+    <section id="screen-practice" class="card hidden">
+      <div class="banner-practice">PRACTICE, NOT REAL</div>
+      <div id="drill-list">
+        <h2 style="margin-top: 0;">Pick a pretend scam call to practice</h2>
+        <div id="drill-buttons"></div>
+      </div>
+      <div id="drill-active" class="hidden">
+        <h2 id="drill-title" style="margin-top: 0;"></h2>
+        <p id="drill-script" class="status-note" style="font-size: 1em;"></p>
+        <p id="drill-prompt" style="font-weight: 600;"></p>
+        <div id="drill-choices"></div>
+        <div id="drill-feedback" class="status-note hidden"></div>
+      </div>
+      <div style="margin-top: 1rem;">
+        <button class="btn-small btn-back-home" type="button">← Back to home</button>
+      </div>
+    </section>
+
+    <!-- TELL FAMILY SCREEN -->
+    <section id="screen-family" class="card hidden">
+      <h2 style="margin-top: 0;">Tell a trusted family member</h2>
+      <p class="muted">
+        We never send anything by ourselves. You review the message and send it from your own phone.
+      </p>
+      <label for="family-note-input" style="font-weight: 600;">What happened? (Do not type card numbers or codes)</label>
+      <textarea id="family-note-input" rows="3" style="width: 100%; margin: 0.5rem 0 1rem;" placeholder="Example: Someone called saying they were my bank and asked for gift cards."></textarea>
+      <button id="btn-build-note" class="btn-primary" type="button">Prepare message</button>
+
+      <div id="family-preview-wrap" class="hidden" style="margin-top: 1rem;">
+        <p style="font-weight: 600;">Message ready to send:</p>
+        <p id="family-preview-text" class="status-note"></p>
+        <a id="family-sms-link" href="#" style="display: block; text-align: center; text-decoration: none; margin-top: 0.75rem;">
+          <button class="btn-primary" type="button">Open my text message app</button>
+        </a>
+      </div>
+
+      <div style="margin-top: 1rem;">
+        <button class="btn-small btn-back-home" type="button">← Back to home</button>
+      </div>
+    </section>
+
+    <!-- MONEY SENT SCREEN -->
+    <section id="screen-money" class="card hidden">
+      <h2 style="margin-top: 0;">If money was already sent</h2>
+      <p class="muted">This happens to many people. Act calmly and start with these steps:</p>
+      <label for="payment-type" style="font-weight: 600;">How was it paid?</label>
+      <select id="payment-type" style="width: 100%; margin: 0.5rem 0 1rem;">
+        <option value="gift_card">Gift card</option>
+        <option value="bank">Bank transfer or card</option>
+        <option value="other">Something else</option>
+      </select>
+      <ol id="money-steps"></ol>
+      <button class="btn-small btn-back-home" type="button">← Back to home</button>
+    </section>
+
+    <footer>
+      <p>
+        General information only — not legal, financial, or police advice.
+        Not affiliated with any government agency or company.
+      </p>
